@@ -24,21 +24,28 @@ The Conceptual Core and Model are separate, independently versioned publications
 Each publication remains the source for its own authorship, license and exact
 status.
 
-## Related protocol work: WEXP
+## Related research and engineering: WEXP
 
-[WEXP (Witnessed Execution Protocol)](https://github.com/WEXP-dev) is a related
-protocol engineering effort maintained in a separate GitHub organization. It
-develops appraisal semantics and specifications for execution-related claims.
+[WEXP — Witnessability Exploration](https://github.com/WEXP-dev) is a research
+and engineering initiative exploring how actions performed by software, AI
+agents and distributed systems can be witnessed, how evidence can be preserved
+and evaluated, and what claims that evidence supports. It connects the
+conceptual foundations of Witnessability with technical specifications,
+reproducible experiments and interoperability studies.
 
-[WEXP Appraisal Core -02](https://datatracker.ietf.org/doc/draft-sergeev-wexp-core/02/)
-and [WEXP Coverage -00](https://datatracker.ietf.org/doc/draft-sergeev-wexp-coverage/00/)
-are published **individual Internet-Drafts (work in progress)**. Publication does
-not imply IETF working-group adoption, consensus, endorsement or Internet Standard
-status.
+[WEXP Core -02](https://datatracker.ietf.org/doc/draft-sergeev-wexp-core/02/)
+defines appraisal semantics for exact execution-related claims.
+[WEXP Coverage -01](https://datatracker.ietf.org/doc/draft-sergeev-wexp-coverage/01/)
+addresses bounded population and record-correspondence claims. They are
+separate specifications within the initiative, published as **individual
+Internet-Drafts (work in progress)**. Publication does not imply IETF
+working-group adoption, consensus, endorsement or Internet Standard status.
+Neither specification requires adoption of the entire research initiative,
+and neither replaces a recipient's application decision.
 
-See [how the projects relate](https://witnessability.io/ecosystem/) and the
-[WEXP organization](https://github.com/WEXP-dev) for specifications, implementation
-work and experimental interoperability records.
+See [how the projects relate](https://witnessability.io/ecosystem/),
+[WEXP.dev](https://wexp.dev/) and the [WEXP organization](https://github.com/WEXP-dev)
+for specifications, implementation work and experimental interoperability records.
 
 ## Contribute
 
