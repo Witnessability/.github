@@ -54,3 +54,17 @@ tracker of the relevant public repository and identify the exact claim, source
 version, evidence and assumptions.
 
 [Research purpose and contact](https://witnessability.io/about/#contribute)
+
+## Rights and names
+
+Each linked publication, specification, software repository and data
+artifact retains its own applicable licence and notices. This profile
+does not extend those terms to other material or grant rights in names,
+logos or project marks. Existing permissions and lawful descriptive
+references remain unaffected.
+
+The term witnessability is used as a descriptive conceptual category;
+this notice does not claim exclusive control over ordinary descriptive use.
+
+A GitHub Verified domain indicates GitHub's domain-control verification;
+it does not certify a product, a claim, or conformance to a specification.
